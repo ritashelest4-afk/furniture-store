@@ -4,6 +4,11 @@ This is a furniture store that will open soon!
 The website has a timer that counts down the time until your store opens! You can also relax to music by clicking the player!
 The site includes a convenient product browsing and if you liked the product, you can write us a message!
 
+## My project provides the following interface:
+
+![Demo application](assets/our-store_edit_0.gif)
+
+
 ## Use of technology
 
 - HTML5 
